@@ -5,6 +5,7 @@ import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 
 from .extract import extract
 from .publish import publish
@@ -66,8 +67,9 @@ async def run():
     depth = int(os.getenv("INITIAL_DEPTH", "500"))
     rescan_depth = int(os.getenv("RESCAN_DEPTH", "500"))
     poll_seconds = int(os.getenv("POLL_SECONDS", "600"))
-    if rescan_depth < 1 or poll_seconds < 60:
-        raise ValueError("RESCAN_DEPTH must be positive and POLL_SECONDS at least 60")
+    network_timeout = int(os.getenv("NETWORK_TIMEOUT_SECONDS", "300"))
+    if rescan_depth < 1 or poll_seconds < 60 or network_timeout < 60:
+        raise ValueError("RESCAN_DEPTH must be positive; POLL_SECONDS and NETWORK_TIMEOUT_SECONDS must be at least 60")
     store = Store(DATA_DIR)
     client = TelegramClient(str(DATA_DIR / "telegram"), api_id, api_hash, auto_reconnect=True)
     lock = asyncio.Lock()
@@ -98,6 +100,8 @@ async def run():
         try:
             outcome = await asyncio.to_thread(publish, DATA_DIR, os.getenv("GITHUB_REPOSITORY", "NiceGenn/WebProxy"), os.getenv("GITHUB_BRANCH", "main"))
             LOG.info("GitHub publication: %s", outcome)
+        except HTTPError as error:
+            LOG.warning("GitHub publication failed: HTTP %d", error.code)
         except Exception as error:
             LOG.warning("GitHub publication failed: %s", type(error).__name__)
 
@@ -113,19 +117,19 @@ async def run():
 
     while True:
         try:
-            await client.connect()
-            if not await client.is_user_authorized():
+            await asyncio.wait_for(client.connect(), timeout=network_timeout)
+            if not await asyncio.wait_for(client.is_user_authorized(), timeout=network_timeout):
                 LOG.error("Telegram session missing or expired. Run the separate auth command.")
                 return 2
             catching_up = True
             start_id = int(store.get("last_id", "0"))
             if start_id == 0 and store.get("initialized") is None:
-                count = await scan_recent(depth)
+                count = await asyncio.wait_for(scan_recent(depth), timeout=network_timeout)
                 store.set("initialized", "1")
             else:
-                count = await fetch_since(start_id)
+                count = await asyncio.wait_for(fetch_since(start_id), timeout=network_timeout)
             # Re-read recent messages to detect edits made while the collector was offline.
-            await scan_recent(rescan_depth)
+            await asyncio.wait_for(scan_recent(rescan_depth), timeout=network_timeout)
             while pending:
                 await process(pending.pop(0), False)
             catching_up = False
@@ -137,8 +141,8 @@ async def run():
                     break
                 except asyncio.TimeoutError:
                     pass
-                await fetch_since(int(store.get("last_id", "0")))
-                await scan_recent(rescan_depth)
+                await asyncio.wait_for(fetch_since(int(store.get("last_id", "0"))), timeout=network_timeout)
+                await asyncio.wait_for(scan_recent(rescan_depth), timeout=network_timeout)
                 await finish_collection()
         except FloodWaitError as error:
             LOG.warning("Telegram FloodWait: waiting %d seconds", error.seconds)
@@ -152,7 +156,11 @@ async def run():
         finally:
             catching_up = True
             if client.is_connected():
-                await client.disconnect()
+                try:
+                    await asyncio.wait_for(client.disconnect(), timeout=30)
+                except TimeoutError:
+                    LOG.error("Telegram disconnect timed out; restarting container")
+                    raise SystemExit(1)
 
 
 if __name__ == "__main__":
