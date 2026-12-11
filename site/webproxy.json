@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel": "webproxy",
-  "collected_at": "2026-11-18T19:55:59+00:00",
+  "collected_at": "2026-12-11T13:47:39+00:00",
   "proxies": [
     {
       "server": "154.85.19.193.sslip.io",
@@ -310,10 +310,10 @@
     {
       "server": "mtproto.win",
       "secret": "dde5544cb710bae52b8bcbc05375921c16",
-      "source_url": "https://t.me/webproxy/564",
-      "message_date": "2026-11-14T18:45:01+00:00",
+      "source_url": "https://t.me/webproxy/590",
+      "message_date": "2026-11-20T10:45:02+00:00",
       "first_seen": "2026-10-20T00:01:52+00:00",
-      "last_seen": "2026-11-14T18:53:00+00:00"
+      "last_seen": "2026-12-11T13:47:39+00:00"
     },
     {
       "server": "my.woyt.pro",
@@ -806,10 +806,10 @@
     {
       "server": "zarnia.xyz",
       "secret": "ddfd367c42b90b0d8ec99796e343454424",
-      "source_url": "https://t.me/webproxy/573",
-      "message_date": "2026-11-17T12:45:01+00:00",
+      "source_url": "https://t.me/webproxy/622",
+      "message_date": "2026-11-30T08:45:01+00:00",
       "first_seen": "2026-10-27T17:22:43+00:00",
-      "last_seen": "2026-11-17T12:51:00+00:00"
+      "last_seen": "2026-11-30T13:35:59+00:00"
     },
     {
       "server": "clients-5.drive.klukva.online",
@@ -1030,10 +1030,10 @@
     {
       "server": "host.lavazemi3.co.uk",
       "secret": "dea62db6b5217e5679e0a74b8a061840",
-      "source_url": "https://t.me/webproxy/581",
-      "message_date": "2026-11-18T19:03:51+00:00",
+      "source_url": "https://t.me/webproxy/587",
+      "message_date": "2026-11-19T20:06:14+00:00",
       "first_seen": "2026-11-12T13:20:01+00:00",
-      "last_seen": "2026-11-18T19:55:59+00:00"
+      "last_seen": "2026-11-19T21:14:34+00:00"
     },
     {
       "server": "foxkhabar.iranbetter.site",
@@ -1134,10 +1134,242 @@
     {
       "server": "web.boberlox.site",
       "secret": "dd9a04242727dfa0a4a7c77e7813929c01",
-      "source_url": "https://t.me/webproxy/575",
-      "message_date": "2026-11-17T14:45:01+00:00",
+      "source_url": "https://t.me/webproxy/621",
+      "message_date": "2026-11-29T12:45:01+00:00",
       "first_seen": "2026-11-17T14:52:03+00:00",
-      "last_seen": "2026-11-17T14:52:03+00:00"
+      "last_seen": "2026-12-05T05:58:14+00:00"
+    },
+    {
+      "server": "zvzyxzeeux8s.y7zbazeaub2s.workers.dev",
+      "secret": "9cce9d03abad7751267123d57bc48526",
+      "source_url": "https://t.me/webproxy/590",
+      "message_date": "2026-11-20T10:45:02+00:00",
+      "first_seen": "2026-11-20T10:51:22+00:00",
+      "last_seen": "2026-12-11T13:47:39+00:00"
+    },
+    {
+      "server": "netmellich.kdns.fr",
+      "secret": "85b5c0ac348d044665b11275a6aa3066",
+      "source_url": "https://t.me/webproxy/595",
+      "message_date": "2026-11-21T11:15:39+00:00",
+      "first_seen": "2026-11-21T11:23:16+00:00",
+      "last_seen": "2026-11-21T11:23:16+00:00"
+    },
+    {
+      "server": "rt.iw3.ccwu.cc",
+      "secret": "d05fb99d446b43d08fdd37a2eb0644cc",
+      "source_url": "https://t.me/webproxy/598",
+      "message_date": "2026-11-22T06:45:01+00:00",
+      "first_seen": "2026-11-22T06:52:55+00:00",
+      "last_seen": "2026-11-22T11:25:13+00:00"
+    },
+    {
+      "server": "free-tg.componovpn.com",
+      "secret": "ed434dbb9d53ad9f7f322d97458499c1",
+      "source_url": "https://t.me/webproxy/601",
+      "message_date": "2026-11-22T16:45:01+00:00",
+      "first_seen": "2026-11-22T16:48:38+00:00",
+      "last_seen": "2026-11-22T18:19:29+00:00"
+    },
+    {
+      "server": "products.maxmir-energy.ru",
+      "secret": "2e65726e6965746865686f672e636f6d",
+      "source_url": "https://t.me/webproxy/602",
+      "message_date": "2026-11-22T19:10:12+00:00",
+      "first_seen": "2026-11-22T19:20:11+00:00",
+      "last_seen": "2026-11-24T10:51:21+00:00"
+    },
+    {
+      "server": "service.bytnx.com",
+      "secret": "2e65726e6965746865686f672e636f6d",
+      "source_url": "https://t.me/webproxy/602",
+      "message_date": "2026-11-22T19:10:12+00:00",
+      "first_seen": "2026-11-22T19:20:11+00:00",
+      "last_seen": "2026-11-24T10:51:21+00:00"
+    },
+    {
+      "server": "5iz4qfexubts.obznwde5ujxs.workers.dev",
+      "secret": "eaeaf92fe0ed11565d1f2256a3bfceea",
+      "source_url": "https://t.me/webproxy/603",
+      "message_date": "2026-11-23T10:23:16+00:00",
+      "first_seen": "2026-11-23T10:26:32+00:00",
+      "last_seen": "2026-11-23T10:26:32+00:00"
+    },
+    {
+      "server": "tgv5099.tgzy.org",
+      "secret": "dd71eef42443c3647104a089a4a2fd55c4",
+      "source_url": "https://t.me/webproxy/603",
+      "message_date": "2026-11-23T10:23:16+00:00",
+      "first_seen": "2026-11-23T10:26:32+00:00",
+      "last_seen": "2026-11-23T10:26:32+00:00"
+    },
+    {
+      "server": "xmatrixx.co.uk",
+      "secret": "2f48b03cc79d4d2861100273256bfcb3",
+      "source_url": "https://t.me/webproxy/617",
+      "message_date": "2026-11-26T20:19:36+00:00",
+      "first_seen": "2026-11-26T20:26:17+00:00",
+      "last_seen": "2026-11-27T07:50:36+00:00"
+    },
+    {
+      "server": "web-pl1.volnyput.link",
+      "secret": "dd4ed25c29c1c241d1e51fd7ccad7246e7",
+      "source_url": "https://t.me/webproxy/618",
+      "message_date": "2026-11-28T08:47:13+00:00",
+      "first_seen": "2026-11-28T08:55:52+00:00",
+      "last_seen": "2026-11-28T08:55:52+00:00"
+    },
+    {
+      "server": "web.maxim-api.com",
+      "secret": "45504fbde3b4fa81c39b1cd21182510a",
+      "source_url": "https://t.me/webproxy/618",
+      "message_date": "2026-11-28T08:47:13+00:00",
+      "first_seen": "2026-11-28T08:55:52+00:00",
+      "last_seen": "2026-11-28T08:55:52+00:00"
+    },
+    {
+      "server": "polenne.xyz",
+      "secret": "ddb39767f6c1ef9b70413ff72e61f5bea0",
+      "source_url": "https://t.me/webproxy/643",
+      "message_date": "2026-12-10T10:45:01+00:00",
+      "first_seen": "2026-11-29T10:50:44+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "edge.tarquelin.com",
+      "secret": "dd106644f7d1af2eecccb3b8843f7db5d1",
+      "source_url": "https://t.me/webproxy/629",
+      "message_date": "2026-12-05T19:53:59+00:00",
+      "first_seen": "2026-11-30T14:16:56+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "pixelnest.club",
+      "secret": "ddac508ddd29269bc99cf3931b6978eadd",
+      "source_url": "https://t.me/webproxy/626",
+      "message_date": "2026-12-02T16:45:01+00:00",
+      "first_seen": "2026-12-02T16:51:13+00:00",
+      "last_seen": "2026-12-04T12:30:35+00:00"
+    },
+    {
+      "server": "compat.hajhossein.esq",
+      "secret": "ddb0427d247a7c7bbe86dd75d0a19755bf",
+      "source_url": "https://t.me/webproxy/644",
+      "message_date": "2026-12-10T15:54:18+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "cubelore.top",
+      "secret": "fa9b1a9ad350e6b032c4b0f4fa3c7960",
+      "source_url": "https://t.me/webproxy/629",
+      "message_date": "2026-12-05T19:53:59+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "fast.hajhossein.cc",
+      "secret": "ddb0427d247a7c7bbe86dd75d0a19755bf",
+      "source_url": "https://t.me/webproxy/636",
+      "message_date": "2026-12-07T20:46:16+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "four.xrapp.ru",
+      "secret": "453e6e7aedc33e39219fae8ef1aec85c",
+      "source_url": "https://t.me/webproxy/637",
+      "message_date": "2026-12-08T09:59:01+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "handmadeisf.ir",
+      "secret": "7ddae5ef563e37c0c7e23c0b3300f287",
+      "source_url": "https://t.me/webproxy/639",
+      "message_date": "2026-12-09T12:23:29+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "hey.mamadkhatar.com",
+      "secret": "dd9e0acc7d6abd54868a26fafd1446bc30",
+      "source_url": "https://t.me/webproxy/638",
+      "message_date": "2026-12-08T19:09:14+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "hoo.mamadkhatar.com",
+      "secret": "dd641dadcfc977027254d8b34e4eb750e0",
+      "source_url": "https://t.me/webproxy/639",
+      "message_date": "2026-12-09T12:23:29+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "ir.origintea.ru",
+      "secret": "dd4695205b8b010fdd7833f5f0d7e273ad",
+      "source_url": "https://t.me/webproxy/638",
+      "message_date": "2026-12-08T19:09:14+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "ir.tram-gallery.ru",
+      "secret": "dd177149df6179f896015a9031ca7bf24d",
+      "source_url": "https://t.me/webproxy/642",
+      "message_date": "2026-12-10T09:45:15+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "ogo.2titi.cfd",
+      "secret": "dd03dbf8968c18cf79a33d435af9581fe6",
+      "source_url": "https://t.me/webproxy/637",
+      "message_date": "2026-12-08T09:59:01+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "prismcache.co.uk",
+      "secret": "dd5c89ab20266ce759f96a0745b63d7cdf",
+      "source_url": "https://t.me/webproxy/641",
+      "message_date": "2026-12-09T16:35:19+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "sin.muzzles.ru",
+      "secret": "ddabf13064a3bf0851a02ad67114f842ce",
+      "source_url": "https://t.me/webproxy/635",
+      "message_date": "2026-12-07T15:44:26+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "speed.hajhossein.cc",
+      "secret": "dd4c92ec538ceffb57539f408ec8f49fd6",
+      "source_url": "https://t.me/webproxy/636",
+      "message_date": "2026-12-07T20:46:16+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "w-2.getkey.dev",
+      "secret": "ddea058e40a2847f3017e73009ee9a0e6d",
+      "source_url": "https://t.me/webproxy/644",
+      "message_date": "2026-12-10T15:54:18+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
+    },
+    {
+      "server": "webtest.mtproto.world",
+      "secret": "d55cdbf3205c81b071755708c95a588e",
+      "source_url": "https://t.me/webproxy/635",
+      "message_date": "2026-12-07T15:44:26+00:00",
+      "first_seen": "2026-12-11T13:47:36+00:00",
+      "last_seen": "2026-12-11T13:47:36+00:00"
     }
   ]
 }
